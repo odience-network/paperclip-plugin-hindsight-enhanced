@@ -216,7 +216,7 @@ jobs:
         ref: ${{ github.event.pull_request.head.sha || '' }}
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '20'
         cache: 'npm'
@@ -242,7 +242,7 @@ jobs:
         ref: ${{ github.event.pull_request.head.sha || '' }}
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '22'
         cache: 'npm'
@@ -273,7 +273,7 @@ jobs:
         ref: ${{ github.event.pull_request.head.sha || '' }}
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '22'
         cache: 'npm'
@@ -328,7 +328,7 @@ jobs:
         ref: ${{ github.event.pull_request.head.sha || '' }}
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '22'
         cache: 'npm'
@@ -433,7 +433,7 @@ jobs:
         ref: ${{ github.event.pull_request.head.sha || '' }}
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '22'
 
@@ -468,7 +468,7 @@ jobs:
         deno-version: v2.x
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '22'
 
@@ -494,7 +494,7 @@ jobs:
         ref: ${{ github.event.pull_request.head.sha || '' }}
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '22'
 
@@ -524,7 +524,7 @@ jobs:
         ref: ${{ github.event.pull_request.head.sha || '' }}
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '22'
 
@@ -554,7 +554,7 @@ jobs:
         ref: ${{ github.event.pull_request.head.sha || '' }}
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '22'
         cache: 'npm'
@@ -586,7 +586,7 @@ jobs:
         ref: ${{ github.event.pull_request.head.sha || '' }}
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '22'
 
@@ -616,7 +616,7 @@ jobs:
         ref: ${{ github.event.pull_request.head.sha || '' }}
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '22'
 
@@ -646,7 +646,7 @@ jobs:
         ref: ${{ github.event.pull_request.head.sha || '' }}
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '22'
 
@@ -714,7 +714,7 @@ jobs:
         ref: ${{ github.event.pull_request.head.sha || '' }}
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '20'
         cache: 'npm'
@@ -773,7 +773,7 @@ jobs:
         ref: ${{ github.event.pull_request.head.sha || '' }}
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '20'
         cache: 'npm'
@@ -1480,7 +1480,7 @@ jobs:
         python-version-file: ".python-version"
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '20'
 
@@ -1809,7 +1809,7 @@ jobs:
         python-version-file: ".python-version"
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '20'
 
@@ -1926,7 +1926,7 @@ jobs:
         python-version-file: ".python-version"
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '20'
         cache: 'npm'
@@ -2309,7 +2309,7 @@ jobs:
         python-version-file: ".python-version"
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '22'
 
@@ -3182,7 +3182,7 @@ jobs:
         python-version-file: ".python-version"
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '20'
         cache: 'npm'
@@ -3294,7 +3294,7 @@ jobs:
 
     - name: Set up Node.js
       if: matrix.language == 'node'
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '20'
         cache: 'npm'
@@ -3479,7 +3479,7 @@ jobs:
         python-version-file: ".python-version"
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '20'
         cache: 'npm'
